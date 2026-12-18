@@ -2,6 +2,7 @@
 
 # CEPO: A General Framework for Improving Prompt Optimization in Multi-Agent Systems
 
+![ICLR 2027](https://img.shields.io/badge/ICLR-2027-7c3aed.svg)
 [![arXiv](https://img.shields.io/badge/arXiv-2610.34722-b31b1b.svg)](https://arxiv.org/abs/2610.34722)
 [![Project Page](https://img.shields.io/badge/Project-Page-1f4fbf.svg)](https://mlvlab.github.io/CEPO/)
 
@@ -24,17 +25,19 @@ coordination) and per-agent **executor prompts** (agent-level execution), and op
 layers sequentially with role-aligned guidance on top of an existing prompt optimizer
 (PE2, OPRO, ProTeGi, ...).
 
-## Code
+## News
 
-🚧 **Coming soon.**
+- **2026.12.18** &nbsp;🎉 CEPO is accepted to **ICLR 2027**!
+- **2026.10.26** &nbsp;📄 The preprint is out on [arXiv](https://arxiv.org/abs/2610.34722).
+- 🚧 Code is **coming soon**.
 
 ## Citation
 
 ```bibtex
-@article{kim2026cepo,
-  title   = {CEPO: A General Framework for Improving Prompt Optimization in Multi-Agent Systems},
-  author  = {Kim, Jongha and Lee, Seohyun and Chung, Jonathan Minho and Yoon, Jinsung and Kim, Hyunwoo J.},
-  journal = {arXiv preprint arXiv:2610.34722},
-  year    = {2026}
+@inproceedings{kim2027cepo,
+  title     = {CEPO: A General Framework for Improving Prompt Optimization in Multi-Agent Systems},
+  author    = {Kim, Jongha and Lee, Seohyun and Chung, Jonathan Minho and Yoon, Jinsung and Kim, Hyunwoo J.},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }
 ```
